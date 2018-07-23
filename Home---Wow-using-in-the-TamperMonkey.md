@@ -5,7 +5,6 @@ For using by tampermonkey paste the code below:
 // @version      0.2
 // @author       Erick Luiz
 // @match        localhost:8006/ifcr/*
-// @require      https://code.jquery.com/jquery-2.1.4.min.js
 // @require https://raw.githubusercontent.com/erickLFLopes/endecaTools/master/endecaTools.js
 // @grant   GM_getValue
 // @grant   GM_setValue
