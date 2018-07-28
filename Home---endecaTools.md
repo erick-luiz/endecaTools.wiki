@@ -1,0 +1,3 @@
+endecaTools is a script for to help in development of cartridgers in the endeca of Oracle. Basically allows witch the developer recover yours resources for only please describe them, and also give a area of convertion of commun text for unicode. Yours layout consist in a menu witch is add in the Endeca.
+
+![Sample od endeca tools ](https://raw.githubusercontent.com/erickLFLopes/endecaTools/master/img/sample%20plugin%20-%20Endeca%20Tools.png)
