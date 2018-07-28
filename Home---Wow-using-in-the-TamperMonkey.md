@@ -1,7 +1,9 @@
 For using by tampermonkey paste the code below: 
 
 // ==UserScript==
+
 // @name         Endeca Tools
+
 // @version      0.2
 // @author       Erick Luiz
 // @match        localhost:8006/ifcr/*
